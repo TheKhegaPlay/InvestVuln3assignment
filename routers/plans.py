@@ -1,0 +1,85 @@
+from fastapi import APIRouter, Depends, Query, HTTPException
+from sqlalchemy.orm import Session
+import crud, schemas
+from database import get_db
+from routers.auth import get_current_user
+import logging
+
+logger = logging.getLogger(__name__)
+
+router = APIRouter(prefix="/plans", tags=["plans"])
+
+@router.post("/", response_model=schemas.ProductionPlanResponse)
+async def create_plan(
+    plan: schemas.ProductionPlanCreate,
+    current_user = Depends(get_current_user),
+    db: Session = Depends(get_db)
+):
+    """✅ Создаём план (только planner и master)"""
+    # ✅ ROLE CHECK
+    if current_user.role not in ["planner", "master"]:
+        logger.warning(f"Unauthorized plan creation attempt by {current_user.username}")
+        raise HTTPException(status_code=403, detail="Only planner or master can create plans")
+    
+    db_plan = crud.create_production_plan(db, plan, current_user.id)
+    return db_plan
+
+@router.get("/", response_model=list[schemas.ProductionPlanResponse])
+async def list_plans(
+    current_user = Depends(get_current_user),
+    db: Session = Depends(get_db)
+):
+    """✅ Список планов с BOLA: видим свои + если master/planner то все"""
+    plans = crud.get_user_plans(db, current_user.id, current_user.role)
+    return plans
+
+@router.get("/search", response_model=list[schemas.ProductionPlanResponse])
+async def search_plans(
+    q: str = Query(..., min_length=1, max_length=100),
+    current_user = Depends(get_current_user),
+    db: Session = Depends(get_db)
+):
+    """✅ Поиск планов (параметризованный запрос - БЕЗ SQL injection)"""
+    plans = crud.search_plans(db, q, current_user.id, current_user.role)
+    return plans
+
+@router.get("/{plan_id}", response_model=schemas.ProductionPlanResponse)
+async def get_plan(
+    plan_id: int,
+    current_user = Depends(get_current_user),
+    db: Session = Depends(get_db)
+):
+    """✅ Получить план с BOLA проверкой"""
+    plan = crud.get_production_plan(db, plan_id, current_user.id, current_user.role)
+    return plan
+
+@router.put("/{plan_id}", response_model=schemas.ProductionPlanResponse)
+async def update_plan(
+    plan_id: int,
+    plan_update: schemas.ProductionPlanUpdate,
+    current_user = Depends(get_current_user),
+    db: Session = Depends(get_db)
+):
+    """✅ Обновить план (только creator или planner)"""
+    plan = crud.update_production_plan(db, plan_id, plan_update, current_user.id, current_user.role)
+    return plan
+
+@router.delete("/{plan_id}")
+async def delete_plan(
+    plan_id: int,
+    current_user = Depends(get_current_user),
+    db: Session = Depends(get_db)
+):
+    """✅ Удалить план (только creator или planner)"""
+    crud.delete_production_plan(db, plan_id, current_user.id, current_user.role)
+    return {"message": "Plan deleted successfully"}
+
+@router.get("/{plan_id}/operations", response_model=list[schemas.ProductionOperationResponse])
+async def get_plan_operations(
+    plan_id: int,
+    current_user = Depends(get_current_user),
+    db: Session = Depends(get_db)
+):
+    """✅ Получить операции для плана"""
+    operations = crud.get_plan_operations(db, plan_id, current_user.id, current_user.role)
+    return operations

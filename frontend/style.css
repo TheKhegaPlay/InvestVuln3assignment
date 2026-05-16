@@ -1,0 +1,420 @@
+/* ✅ Production Planning System V2 - Secure Styles */
+
+:root {
+    --primary-color: #007bff;
+    --danger-color: #dc3545;
+    --success-color: #28a745;
+    --warning-color: #ffc107;
+    --dark-color: #343a40;
+    --secure-color: #6f42c1;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    padding: 20px 0;
+}
+
+/* ✅ Navigation Bar */
+.navbar {
+    background: linear-gradient(90deg, #2c3e50 0%, #34495e 100%);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    padding: 15px 0;
+}
+
+.navbar-brand {
+    font-weight: 700;
+    font-size: 1.3rem;
+    transition: all 0.3s;
+}
+
+.navbar-brand:hover {
+    transform: scale(1.05);
+}
+
+/* ✅ Container */
+.container {
+    max-width: 1200px;
+    background-color: rgba(255, 255, 255, 0.95);
+    border-radius: 10px;
+    padding: 30px;
+    margin-top: 20px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+}
+
+/* ✅ Cards */
+.card {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+    border: none;
+    border-radius: 8px;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.card-header {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border-radius: 8px 8px 0 0;
+    padding: 15px 20px;
+    border: none;
+}
+
+.card-header h4 {
+    margin: 0;
+    font-weight: 600;
+}
+
+.card.border-primary {
+    border-color: var(--primary-color) !important;
+}
+
+.card.border-secondary {
+    border-color: #6c757d !important;
+}
+
+/* ✅ Buttons */
+.btn {
+    border-radius: 6px;
+    transition: all 0.2s;
+    font-weight: 500;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border: none;
+}
+
+.btn-primary:hover {
+    background: linear-gradient(135deg, #5568d3 0%, #6d419a 100%);
+}
+
+.btn-success {
+    background-color: #28a745;
+}
+
+.btn-success:hover {
+    background-color: #218838;
+}
+
+.btn-warning {
+    background-color: #ffc107;
+    color: #000;
+}
+
+.btn-danger {
+    background-color: #dc3545;
+}
+
+.btn-outline-danger {
+    color: #dc3545;
+    border-color: #dc3545;
+}
+
+.btn-outline-danger:hover {
+    background-color: #dc3545;
+    color: white;
+}
+
+/* ✅ Forms */
+.form-control {
+    border-radius: 6px;
+    border: 1px solid #ddd;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.form-control:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 0.2rem rgba(102, 126, 234, 0.25);
+}
+
+.form-label {
+    font-weight: 500;
+    color: #333;
+    margin-bottom: 0.5rem;
+}
+
+/* ✅ Badges */
+.badge {
+    padding: 0.5rem 0.75rem;
+    border-radius: 20px;
+    font-weight: 500;
+}
+
+.badge.bg-info {
+    background-color: #17a2b8;
+}
+
+.badge.bg-success {
+    background-color: #28a745;
+}
+
+.badge.bg-warning {
+    background-color: #ffc107;
+    color: #000;
+}
+
+.badge.bg-danger {
+    background-color: #dc3545;
+}
+
+/* ✅ Alerts */
+.alert {
+    border-radius: 6px;
+    border: none;
+    padding: 15px 20px;
+    margin-bottom: 20px;
+    animation: slideIn 0.3s ease-in;
+}
+
+.alert-danger {
+    background-color: #f8d7da;
+    color: #721c24;
+}
+
+.alert-success {
+    background-color: #d4edda;
+    color: #155724;
+}
+
+.alert-warning {
+    background-color: #fff3cd;
+    color: #856404;
+}
+
+.alert-info {
+    background-color: #d1ecf1;
+    color: #0c5460;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ✅ Stats Cards */
+.card.bg-info {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+    color: white;
+}
+
+.card.bg-warning {
+    background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%) !important;
+    color: white;
+}
+
+.card.bg-success {
+    background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%) !important;
+    color: white;
+}
+
+.card.bg-secondary {
+    background: linear-gradient(135deg, #7c8ff2 0%, #8ba3ef 100%) !important;
+    color: white;
+}
+
+.card.bg-info .card-title,
+.card.bg-warning .card-title,
+.card.bg-success .card-title,
+.card.bg-secondary .card-title {
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.card.bg-info .display-6,
+.card.bg-warning .display-6,
+.card.bg-success .display-6,
+.card.bg-secondary .display-6 {
+    font-weight: 700;
+    font-size: 2.5rem;
+}
+
+/* ✅ Plan Cards */
+.plan-card {
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    transition: all 0.3s;
+}
+
+.plan-card:hover {
+    border-color: var(--primary-color);
+}
+
+.plan-card.border-primary {
+    border-color: var(--primary-color) !important;
+    background-color: #f0f8ff;
+}
+
+/* ✅ Operations List */
+.operation-item {
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    background-color: white;
+    margin-bottom: 10px;
+    transition: all 0.3s;
+}
+
+.operation-item:hover {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.operation-item.completed {
+    background-color: #d4edda;
+    border-color: var(--success-color);
+}
+
+.operation-item.in_progress {
+    background-color: #fff3cd;
+    border-color: var(--warning-color);
+}
+
+.operation-item.pending {
+    background-color: #e2e3e5;
+    border-color: #6c757d;
+}
+
+/* ✅ Border utilities */
+.border-secondary {
+    border-color: #6c757d !important;
+}
+
+.border-warning {
+    border-color: #ffc107 !important;
+}
+
+.border-success {
+    border-color: #28a745 !important;
+}
+
+.border-3 {
+    border-width: 3px !important;
+}
+
+/* ✅ Text utilities */
+.text-muted {
+    color: #6c757d !important;
+}
+
+.text-danger {
+    color: #dc3545 !important;
+}
+
+.text-success {
+    color: #28a745 !important;
+}
+
+/* ✅ Responsive Design */
+@media (max-width: 768px) {
+    .container {
+        padding: 15px;
+        border-radius: 0;
+    }
+
+    .navbar-brand {
+        font-size: 1.1rem;
+    }
+
+    .card {
+        margin-bottom: 15px;
+    }
+
+    .btn {
+        font-size: 0.9rem;
+        padding: 0.4rem 0.8rem;
+    }
+
+    .display-6 {
+        font-size: 1.8rem !important;
+    }
+}
+
+/* ✅ Security Enhancement Styles */
+.secure-badge {
+    display: inline-block;
+    background-color: #6f42c1;
+    color: white;
+    padding: 2px 6px;
+    border-radius: 3px;
+    font-size: 0.75rem;
+    font-weight: bold;
+}
+
+.form-text {
+    color: #6c757d;
+    font-size: 0.875rem;
+    display: block;
+    margin-top: 0.25rem;
+}
+
+/* ✅ Login/Register Form Styles */
+#login-section, #register-section {
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+#login-section .card, #register-section .card {
+    max-width: 500px;
+    width: 100%;
+}
+
+#login-error, #register-error, #create-plan-error {
+    display: none;
+}
+
+/* ✅ Dark mode support */
+@media (prefers-color-scheme: dark) {
+    body {
+        background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+    }
+
+    .container {
+        background-color: rgba(30, 30, 30, 0.95);
+        color: #e0e0e0;
+    }
+
+    .card {
+        background-color: #2d2d2d;
+        color: #e0e0e0;
+    }
+
+    .form-control {
+        background-color: #3d3d3d;
+        color: #e0e0e0;
+        border-color: #555;
+    }
+
+    .form-label {
+        color: #e0e0e0;
+    }
+
+    .text-muted {
+        color: #999 !important;
+    }
+}
