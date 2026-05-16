@@ -1,0 +1,104 @@
+2026-05-16 05:00:51,924 - passlib.handlers.bcrypt - WARNING - [bcrypt.py:622] - (trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "B:\GitHubRepos\Investigation_of_software_source_code\production-planning-mvp-ai\venv\Lib\site-packages\passlib\handlers\bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+              ^^^^^^^^^^^^^^^^^
+AttributeError: module 'bcrypt' has no attribute '__about__'
+2026-05-16 05:01:30,072 - passlib.handlers.bcrypt - WARNING - [bcrypt.py:622] - (trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "B:\GitHubRepos\Investigation_of_software_source_code\production-planning-mvp-ai\venv\Lib\site-packages\passlib\handlers\bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+              ^^^^^^^^^^^^^^^^^
+AttributeError: module 'bcrypt' has no attribute '__about__'
+2026-05-16 05:10:48,387 - passlib.handlers.bcrypt - WARNING - [bcrypt.py:622] - (trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "B:\GitHubRepos\Investigation_of_software_source_code\production-planning-mvp-ai\venv\Lib\site-packages\passlib\handlers\bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+              ^^^^^^^^^^^^^^^^^
+AttributeError: module 'bcrypt' has no attribute '__about__'
+2026-05-16 05:10:48,647 - routers.auth - WARNING - [auth.py:86] - JWT decode error: Subject must be a string.
+2026-05-16 05:10:48,648 - main - WARNING - [main.py:106] - HTTP 401: Invalid token from 127.0.0.1
+2026-05-16 05:10:52,429 - routers.auth - WARNING - [auth.py:86] - JWT decode error: Subject must be a string.
+2026-05-16 05:10:52,429 - main - WARNING - [main.py:106] - HTTP 401: Invalid token from 127.0.0.1
+2026-05-16 05:10:54,089 - routers.auth - WARNING - [auth.py:86] - JWT decode error: Subject must be a string.
+2026-05-16 05:10:54,089 - main - WARNING - [main.py:106] - HTTP 401: Invalid token from 127.0.0.1
+2026-05-16 05:10:55,824 - routers.auth - WARNING - [auth.py:86] - JWT decode error: Subject must be a string.
+2026-05-16 05:10:55,824 - main - WARNING - [main.py:106] - HTTP 401: Invalid token from 127.0.0.1
+2026-05-16 05:10:55,994 - routers.auth - WARNING - [auth.py:86] - JWT decode error: Subject must be a string.
+2026-05-16 05:10:55,994 - main - WARNING - [main.py:106] - HTTP 401: Invalid token from 127.0.0.1
+2026-05-16 05:10:56,140 - routers.auth - WARNING - [auth.py:86] - JWT decode error: Subject must be a string.
+2026-05-16 05:10:56,140 - main - WARNING - [main.py:106] - HTTP 401: Invalid token from 127.0.0.1
+2026-05-16 05:10:56,466 - routers.auth - WARNING - [auth.py:86] - JWT decode error: Subject must be a string.
+2026-05-16 05:10:56,467 - main - WARNING - [main.py:106] - HTTP 401: Invalid token from 127.0.0.1
+2026-05-16 05:10:56,632 - routers.auth - WARNING - [auth.py:86] - JWT decode error: Subject must be a string.
+2026-05-16 05:10:56,632 - main - WARNING - [main.py:106] - HTTP 401: Invalid token from 127.0.0.1
+2026-05-16 05:10:56,799 - routers.auth - WARNING - [auth.py:86] - JWT decode error: Subject must be a string.
+2026-05-16 05:10:56,799 - main - WARNING - [main.py:106] - HTTP 401: Invalid token from 127.0.0.1
+2026-05-16 05:10:56,970 - routers.auth - WARNING - [auth.py:86] - JWT decode error: Subject must be a string.
+2026-05-16 05:10:56,970 - main - WARNING - [main.py:106] - HTTP 401: Invalid token from 127.0.0.1
+2026-05-16 05:10:57,131 - routers.auth - WARNING - [auth.py:86] - JWT decode error: Subject must be a string.
+2026-05-16 05:10:57,131 - main - WARNING - [main.py:106] - HTTP 401: Invalid token from 127.0.0.1
+2026-05-16 05:10:57,327 - routers.auth - WARNING - [auth.py:86] - JWT decode error: Subject must be a string.
+2026-05-16 05:10:57,327 - main - WARNING - [main.py:106] - HTTP 401: Invalid token from 127.0.0.1
+2026-05-16 05:10:57,469 - routers.auth - WARNING - [auth.py:86] - JWT decode error: Subject must be a string.
+2026-05-16 05:10:57,470 - main - WARNING - [main.py:106] - HTTP 401: Invalid token from 127.0.0.1
+2026-05-16 05:10:57,679 - routers.auth - WARNING - [auth.py:86] - JWT decode error: Subject must be a string.
+2026-05-16 05:10:57,679 - main - WARNING - [main.py:106] - HTTP 401: Invalid token from 127.0.0.1
+2026-05-16 05:10:58,200 - routers.auth - WARNING - [auth.py:86] - JWT decode error: Subject must be a string.
+2026-05-16 05:10:58,201 - main - WARNING - [main.py:106] - HTTP 401: Invalid token from 127.0.0.1
+2026-05-16 05:12:13,803 - routers.auth - WARNING - [auth.py:86] - JWT decode error: Subject must be a string.
+2026-05-16 05:12:13,805 - main - WARNING - [main.py:106] - HTTP 401: Invalid token from 127.0.0.1
+2026-05-16 05:12:41,656 - routers.auth - WARNING - [auth.py:89] - JWT decode error: Subject must be a string.
+2026-05-16 05:12:41,657 - main - WARNING - [main.py:106] - HTTP 401: Invalid token from 127.0.0.1
+2026-05-16 05:13:12,228 - passlib.handlers.bcrypt - WARNING - [bcrypt.py:622] - (trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "B:\GitHubRepos\Investigation_of_software_source_code\production-planning-mvp-ai\venv\Lib\site-packages\passlib\handlers\bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+              ^^^^^^^^^^^^^^^^^
+AttributeError: module 'bcrypt' has no attribute '__about__'
+2026-05-16 05:13:12,486 - routers.auth - WARNING - [auth.py:89] - JWT decode error: Subject must be a string.
+2026-05-16 05:13:12,487 - main - WARNING - [main.py:106] - HTTP 401: Invalid token from 127.0.0.1
+2026-05-16 05:14:15,187 - routers.auth - WARNING - [auth.py:89] - JWT decode error: Subject must be a string.
+2026-05-16 05:14:15,188 - main - WARNING - [main.py:106] - HTTP 401: Invalid token from 127.0.0.1
+2026-05-16 05:14:37,016 - routers.auth - WARNING - [auth.py:89] - JWT decode error: Subject must be a string.
+2026-05-16 05:14:37,016 - main - WARNING - [main.py:106] - HTTP 401: Invalid token from 127.0.0.1
+2026-05-16 05:15:06,300 - routers.auth - WARNING - [auth.py:89] - JWT decode error: Subject must be a string.
+2026-05-16 05:15:06,300 - main - WARNING - [main.py:106] - HTTP 401: Invalid token from 127.0.0.1
+2026-05-16 05:15:29,398 - routers.auth - WARNING - [auth.py:89] - JWT decode error: Subject must be a string.
+2026-05-16 05:15:29,398 - main - WARNING - [main.py:106] - HTTP 401: Invalid token from 127.0.0.1
+2026-05-16 05:15:44,265 - passlib.handlers.bcrypt - WARNING - [bcrypt.py:622] - (trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "B:\GitHubRepos\Investigation_of_software_source_code\production-planning-mvp-ai\venv\Lib\site-packages\passlib\handlers\bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+              ^^^^^^^^^^^^^^^^^
+AttributeError: module 'bcrypt' has no attribute '__about__'
+2026-05-16 05:16:01,147 - routers.auth - WARNING - [auth.py:89] - JWT decode error: Subject must be a string.
+2026-05-16 05:16:01,147 - main - WARNING - [main.py:106] - HTTP 401: Invalid token from 127.0.0.1
+2026-05-16 05:16:12,941 - routers.auth - WARNING - [auth.py:89] - JWT decode error: Subject must be a string.
+2026-05-16 05:16:12,942 - main - WARNING - [main.py:106] - HTTP 401: Invalid token from 127.0.0.1
+2026-05-16 05:16:17,663 - routers.auth - WARNING - [auth.py:89] - JWT decode error: Subject must be a string.
+2026-05-16 05:16:17,666 - main - WARNING - [main.py:106] - HTTP 401: Invalid token from 127.0.0.1
+2026-05-16 05:16:18,573 - routers.auth - WARNING - [auth.py:89] - JWT decode error: Subject must be a string.
+2026-05-16 05:16:18,573 - main - WARNING - [main.py:106] - HTTP 401: Invalid token from 127.0.0.1
+2026-05-16 05:16:23,274 - routers.auth - WARNING - [auth.py:89] - JWT decode error: Subject must be a string.
+2026-05-16 05:16:23,275 - main - WARNING - [main.py:106] - HTTP 401: Invalid token from 127.0.0.1
+2026-05-16 05:16:23,636 - routers.auth - WARNING - [auth.py:89] - JWT decode error: Subject must be a string.
+2026-05-16 05:16:23,637 - main - WARNING - [main.py:106] - HTTP 401: Invalid token from 127.0.0.1
+2026-05-16 05:16:23,939 - routers.auth - WARNING - [auth.py:89] - JWT decode error: Subject must be a string.
+2026-05-16 05:16:23,939 - main - WARNING - [main.py:106] - HTTP 401: Invalid token from 127.0.0.1
+2026-05-16 05:16:24,102 - routers.auth - WARNING - [auth.py:89] - JWT decode error: Subject must be a string.
+2026-05-16 05:16:24,102 - main - WARNING - [main.py:106] - HTTP 401: Invalid token from 127.0.0.1
+2026-05-16 05:16:27,012 - routers.auth - WARNING - [auth.py:89] - JWT decode error: Subject must be a string.
+2026-05-16 05:16:27,012 - main - WARNING - [main.py:106] - HTTP 401: Invalid token from 127.0.0.1
+2026-05-16 05:16:28,005 - routers.auth - WARNING - [auth.py:89] - JWT decode error: Subject must be a string.
+2026-05-16 05:16:28,005 - main - WARNING - [main.py:106] - HTTP 401: Invalid token from 127.0.0.1
+2026-05-16 05:16:28,167 - routers.auth - WARNING - [auth.py:89] - JWT decode error: Subject must be a string.
+2026-05-16 05:16:28,167 - main - WARNING - [main.py:106] - HTTP 401: Invalid token from 127.0.0.1
+2026-05-16 05:16:28,317 - routers.auth - WARNING - [auth.py:89] - JWT decode error: Subject must be a string.
+2026-05-16 05:16:28,317 - main - WARNING - [main.py:106] - HTTP 401: Invalid token from 127.0.0.1
+2026-05-16 05:16:28,480 - routers.auth - WARNING - [auth.py:89] - JWT decode error: Subject must be a string.
+2026-05-16 05:16:28,480 - main - WARNING - [main.py:106] - HTTP 401: Invalid token from 127.0.0.1
+2026-05-16 05:16:28,632 - routers.auth - WARNING - [auth.py:89] - JWT decode error: Subject must be a string.
+2026-05-16 05:16:28,633 - main - WARNING - [main.py:106] - HTTP 401: Invalid token from 127.0.0.1
+2026-05-16 05:16:28,813 - routers.auth - WARNING - [auth.py:89] - JWT decode error: Subject must be a string.
+2026-05-16 05:16:28,813 - main - WARNING - [main.py:106] - HTTP 401: Invalid token from 127.0.0.1
